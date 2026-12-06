@@ -4,9 +4,9 @@ namespace SearchAlgorithms.HtmlBuilders;
 
 public sealed class HtmlTableBuilder
 {
-    private const string TableStyle = "border-collapse: collapse; text-align: center; font-family: Arial, sans-serif; width: 100%; margin-bottom: 20px;";
-    private const string CellStyle = "border: 1px solid black;"; //padding: 6px 10px; removed
-    private const string HeaderStyle = "border: 1px solid black; padding: 8px 10px; background-color: #f2f2f2; font-weight: bold;";
+    private const string TableStyle = "border-collapse: collapse; text-align: center; font-family: Times New Roman; width: 100%;";
+    private const string CellStyle = "border: 1px solid black;";
+    private const string HeaderStyle = "border: 1px solid black; font-weight: bold;";
 
     private readonly int _rowsCount;
     private readonly List<ColumnDefinition> _columns = new List<ColumnDefinition>();

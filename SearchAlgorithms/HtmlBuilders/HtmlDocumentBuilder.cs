@@ -4,8 +4,8 @@ namespace SearchAlgorithms.HtmlBuilders;
 
 public sealed class HtmlDocumentBuilder
 {
-    private const string ParagraphStyle = "font-family: Arial, sans-serif; font-size: 14px; margin: 6px 0;";
-    private const string TitleStyle = "font-family: Arial, sans-serif; margin-bottom: 20px;";
+    private const string ParagraphStyle = "font-family: Times New Roman, sans-serif; font-size: 14px;";
+    private const string TitleStyle = "font-family: Times New Roman, sans-serif;";
 
     private string _documentTitle = "Report";
     private readonly List<XElement> _bodyElements = new List<XElement>();
